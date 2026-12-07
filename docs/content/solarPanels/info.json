@@ -18,33 +18,33 @@
       "name": "Solar Panel System"
     },
     {
-      "thumbnail": "img_0953.jpg",
+      "thumbnail": "IMG_0953.jpg",
       "name": "Batteries"
     },
     {
-      "thumbnail": "img_0682.jpg",
+      "thumbnail": "IMG_0682.jpg",
       "name": "Ctrl Label"
     },
     {
-      "thumbnail": "img_0681.jpg",
+      "thumbnail": "IMG_0681.jpg",
       "name": "Controler"
     },
     {
-      "thumbnail": "img_0816.jpg",
+      "thumbnail": "IMG_0816.jpg",
       "name": "Diodes"
     },
     {
-      "thumbnail": "img_0680.jpg",
+      "thumbnail": "IMG_0680.jpg",
       "name": "Panel Label"
     },
     {
-      "thumbnail": "img_0792.jpg",
+      "thumbnail": "IMG_0792.jpg",
       "name": "Solar Panel"
     },
     {
       "title": "Panel Wiring",
       "text": "I researched the different ways of wiring solar panels. Series to pump up the voltage or parallel. During my research I found that higher voltage DC systems increase the projects complexity and cost so I went with parallel. The label said they were already 17.8 volt solar panels which would be more than enough to charge 12 volt batteries. I also found I could ignore the diodes on the panel since they only come into play when you are wiring in series.",
-      "image": "img_0684.jpg",
+      "image": "IMG_0684.jpg",
       "name": "Connected Panels"
     },
     {
@@ -52,37 +52,37 @@
       "text": "I looked online for solar panel mounting hardware and it was ridiculously expensive. I decided to come up with my own more afordable solution. I need something that would be strong enough to no blow off and also hold the weight of a sticky snowfall.I decided on using aluminum angle and all thread rod. I ran the angle along the top and bottom of the solar panels. I also cut some smaller pieces that I could use as mounting brackets to slide under the shingles."
     },
     {
-      "thumbnail": "img_0809.jpg",
+      "thumbnail": "IMG_0809.jpg",
       "name": "Mounts"
     },
     {
-      "thumbnail": "img_0957.jpg",
+      "thumbnail": "IMG_0957.jpg",
       "name": "Top Mount"
     },
     {
-      "thumbnail": "img_0944.jpg",
+      "thumbnail": "IMG_0944.jpg",
       "name": "Top Rail"
     },
     {
-      "thumbnail": "img_0811.jpg",
+      "thumbnail": "IMG_0811.jpg",
       "name": "Bottom Rail"
     },
     {
       "title": "Bluetooth Charge Controler",
       "text": "Since they are not that expensive I decide to buy a modern charge controler. Today you can get more modern features like bluetooth and some charts of your solar generation and battery life over time. I went with the Wanderer Li 30A 12V PWM. It needs at least 12 volt to function but can handle my 18 volt solar panels. It also supports the GEL batteries I got from my Dad. My panels put out 250 watts which works out to be about 20 Amps at 12 volts.",
-      "image": "img_0951.jpg",
+      "image": "IMG_0951.jpg",
       "name": "Wanderer Bluetooth"
     },
     {
       "title": "Inverter",
       "text": "An intverter is used to convert electricty from 12 volt DC to you house current of 120 volts AC. The original equipment came from a 12 volt system that had no need to convert to AC. I decided to buy the Kinverch 2000 Watt Inverter. It too has bluetooth although it never seems to work.",
-      "image": "img_0952.jpg",
+      "image": "IMG_0952.jpg",
       "name": "Kinverch 2000 Watt"
     },
     {
       "title": "Inverter On The Cheap",
       "text": "Once thing I noticed about most small afordable inverters is they seem designed for limited time use, like when camping. Only the much more expensive higher wattage ones are designed to run all the time. I generally keep the inverter off until I need to power some yard equipment. One of the requirements for this project was that I could charge my power tool batteries all the time. Coincidentally around this time the battery backup for my network server was failing. I knew this had a battery that charged when there was power and was able to convert battery power to 120 volts AC when the power failed. It was also designed to run all the time with only ambient cooling. I decided to crack it open and was lucky to find a 12 volt circuit. I removed the dead battery and wired it to my solar batteries. I also had to remove the power failure alarm or else it would continously beep. Now I have continous 120 volts AC. I could probably run it up to 500 watts which is penty to charge my power tool batteries. I am also using the extra power to run my rock tumbler.",
-      "image": "img_0746.jpg",
+      "image": "IMG_0746.jpg",
       "name": "Running on Battery Backup"
     },
     {
@@ -98,7 +98,7 @@
       "name": "Exterior"
     },
     {
-      "thumbnail": "IMG_0840.png",
+      "thumbnail": "IMG_0840.PNG",
       "name": "Output"
     },
     {

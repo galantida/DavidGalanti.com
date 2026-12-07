@@ -7,7 +7,7 @@
     {
       "title": "Planning",
       "text": "This 3D cube is a group of lights connected together to form not just the shell of a cube but the inside as well. The lights are connected in such a way that each one can be turned on and off independently of one another. This allows one to display three dimensional shapes, animations such as text banners and with a little imagination maybe even simple 3D games.",
-      "image": "cubePic.jpg",
+      "image": "CubePic.JPG",
       "name": "Final Cube",
       "link": null,
       "date": "4/12/13"
@@ -19,7 +19,7 @@
     {
       "title": "The Basics",
       "text": "Normal single color lights have two wires and  they will only light if current can freely flow in one side and out the other.  The key to the cube design is that all of  current in flow side of the lights on each layer are connected and all the lights in each column have their out flow side connected. This is hard to describe but have a look at the Cube Flow Diagram. Even though positive is flowing to the entire layer of lights only the one that also has its out flow connected will light.",
-      "image": "cubeCurrentFlow.jpg",
+      "image": "CubeCurrentFlow.jpg",
       "name": "Basic Grid"
     },
     {
@@ -73,27 +73,27 @@
       "text": "2,048 Solder Connections. This is my life now. Make sure to thoroughly test each row. Not just by lighting each but also try to lift and separate each solder connection. Connection problems will be nearly impossible to find later."
     },
     {
-      "thumbnail": "SolderExample.jpg",
+      "thumbnail": "SolderExample.JPG",
       "name": "Final Row"
     },
     {
-      "thumbnail": "SolderStep5.jpg",
+      "thumbnail": "SolderStep5.JPG",
       "name": "Step 5"
     },
     {
-      "thumbnail": "SolderStep4.jpg",
+      "thumbnail": "SolderStep4.JPG",
       "name": "Step 4"
     },
     {
-      "thumbnail": "SolderStep3.jpg",
+      "thumbnail": "SolderStep3.JPG",
       "name": "Step 3"
     },
     {
-      "thumbnail": "SolderStep2.jpg",
+      "thumbnail": "SolderStep2.JPG",
       "name": "Step 2"
     },
     {
-      "thumbnail": "SolderStep1.jpg",
+      "thumbnail": "SolderStep1.JPG",
       "name": "Step 1"
     },
     {
@@ -101,7 +101,7 @@
       "text": "For lack of better terminology lets call this a 'stack' of eight columns and five layers. When it is complete it will be eight rows by eight columns."
     },
     {
-      "thumbnail": "LEDs.jpg",
+      "thumbnail": "LEDs.JPG",
       "name": "A Stack"
     },
     {
